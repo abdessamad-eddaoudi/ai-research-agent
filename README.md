@@ -38,21 +38,6 @@ User Query
      ↓
   Delivery
 
-## Project Structure
-
-AI-Investment-Research-Agent/
-│
-├── delivery/       # Final output and delivery
-├── llm/            # LLM integration and analysis
-├── processing/     # Data cleaning and processing
-├── report/         # Research report generation
-├── scraping/       # Web data collection
-├── search/         # Information retrieval
-├── utils/          # Utility functions
-│
-├── main.py         # Main application
-└── test.py         # Tests
-
 ## Tech Stack
 
 - Python
