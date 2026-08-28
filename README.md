@@ -53,4 +53,4 @@ The agent generates structured investment research based on the information coll
 
 ## Demo
 
-2–3 minute demo video: Coming soon
+1-2 minute demo video: https://www.loom.com/share/83d7e31856db46999ea25c6a9613d6f4
